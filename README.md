@@ -2,6 +2,12 @@
 
 This can be used in float for transmitting float signal/ plotting graph to the shore side. 
 
+
+Video 
+<video width = "320" height="240" controls>
+<source src="demo.mov" type="video/mp4">
+</video>
+
 I will work on it once I finish my final. Currently, it is in my stm32 project and merge in with a lot of irrevlent functions.  
 
 Not sure if rbc has this library. 
@@ -32,10 +38,11 @@ SPI1_TX in DMA1_Channel_3:
 
 Wiring Diagram: 
 
-TiM3_CH2 ----- [570 ohms] -----------> Video In
+TiM3_CH2 ──[ 560 Ω ]────┬──────► Video In
 
-                            |
-SPI1_MOSI ------ [260 ohms] --------|             (Connect it together)
+SPI1_MOSI - [260 ohms] -──┘             (Connect it together)
+
+GND ────────────────────────────────► GND (Video/Audio GND)
 
 
 If you have any problem. Please feel free to drop an issue to me or like send me a email. I will my best to answer it within a few days 
