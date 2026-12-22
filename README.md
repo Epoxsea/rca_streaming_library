@@ -33,7 +33,9 @@ SPI1_TX in DMA1_Channel_3:
 Wiring Diagram: 
 
 TiM3_CH2 ----- [570 ohms] -----------> Video In
-SPI1_MOSI ------ [260 ohms] ------|             (Connect it together)
+
+                            |
+SPI1_MOSI ------ [260 ohms] --------|             (Connect it together)
 
 
 If you have any problem. Please feel free to drop an issue to me or like send me a email. I will my best to answer it within a few days 
