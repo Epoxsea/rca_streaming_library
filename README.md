@@ -5,7 +5,7 @@ This can be used in float for transmitting float signal/ plotting graph to the s
 
 Video 
 
-<video controls src="demo.mov" title="Demo"></video>
+<video controls src="demo.mp4" title="Demo"></video>
 <!-- <video width = "320" height="240" controls> -->
 <!-- <video src='demo.mov' type="video/mp4" controls></video> -->
 <!-- </video> -->
