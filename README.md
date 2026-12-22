@@ -4,9 +4,9 @@ This can be used in float for transmitting float signal/ plotting graph to the s
 
 
 Video 
-<video width = "320" height="240" controls>
-<source src="demo.mov" type="video/mp4">
-</video>
+<!-- <video width = "320" height="240" controls> -->
+<video src='demo.mov' type="video/mp4" controls></video>
+<!-- </video> -->
 
 I will work on it once I finish my final. Currently, it is in my stm32 project and merge in with a lot of irrevlent functions.  
 
